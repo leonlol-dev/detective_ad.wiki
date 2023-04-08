@@ -12,4 +12,8 @@ I'm placing this here so I don't forget how to make certain objects such as Evid
 6. Turn that GameObject into a prefab.
 7. Add that prefab to the Evidence Item Object.
 
-##
+## Ink Dialogue System
+
+The dialogue system within our game uses Ink, A video game dialogue programming language tool. 
+
+Watch this tutorial to get the gist: https://www.youtube.com/watch?v=KSRpcftVyKg
