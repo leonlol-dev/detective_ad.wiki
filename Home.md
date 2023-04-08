@@ -1,0 +1,15 @@
+Welcome to the detective_ad wiki!
+
+I'm placing this here so I don't forget how to make certain objects such as Evidence and teach you guys how to make items. It's a little bit tedious but I will refine it when I find the time.
+
+## How to make a Evidence Inventory Item
+
+1. Go to "Scripts/Evidence/Items" folder and right click it, then create -> Evidence Item.
+2. Set the variable e.g. name, id and icon.
+3. Make a new GameObject and set the tag as "InventoryEvidence"
+4. Add Item Controller Script.
+5. Add the Evidence Item you made with the name, id and icon to the Item Controller.
+6. Turn that GameObject into a prefab.
+7. Add that prefab to the Evidence Item Object.
+
+##
