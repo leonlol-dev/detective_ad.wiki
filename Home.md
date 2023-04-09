@@ -6,6 +6,7 @@ I'm placing this here so I don't forget how to do certain tasks such as Evidence
 
 1. Go to "Scripts/Evidence/Items" folder and right click it, then create -> Evidence Item.
 2. Set the variable e.g. name, id and icon. 
+
 TIP: Highly recommend you lock your evidence item on the top right should have a lock symbol.
 3. Make a new GameObject and set the tag as "InventoryEvidence"
 4. Add Item Controller Script.
