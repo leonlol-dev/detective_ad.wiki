@@ -21,5 +21,5 @@ Watch this tutorial to get the gist: https://www.youtube.com/watch?v=KSRpcftVyKg
 
 How to implement Ink files into our project:
 1. Go to Dialogue folder, right click add a ink file.
-2. Make a new GameObject add a Trigger Sphere Collider.
+2. Make a new GameObject (usually NPC or Specific item that may trigger a dialogue event) add a Trigger Sphere Collider.
 3. Add Dialogue Trigger and add the JSON of the ink file.
