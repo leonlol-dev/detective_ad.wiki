@@ -1,6 +1,7 @@
 Welcome to the detective_ad wiki!
 
-I'm placing this here so I don't forget how to do certain tasks such as Evidence and teach you guys how to make items. It's a little bit tedious but I will refine it when I find the time.
+I'm placing this here so I don't forget how to do certain tasks such as Evidence and teach you guys how to make items. 
+It's a little bit tedious but I will refine it when I find the time.
 
 ## How to make a Evidence Inventory Item
 
